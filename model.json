@@ -1,0 +1,127 @@
+{
+  "renderedAt": "2026-12-26T15:14:59.892Z",
+  "city": "Amsterdam",
+  "dateShort": "Sat 26 Dec",
+  "dateLine": "Saturday 26 December",
+  "updated": "16:00",
+  "temp": 11,
+  "feels": 6,
+  "humidity": 82,
+  "wind": 28,
+  "windDir": "SW",
+  "cond": "Overcast",
+  "hi": 12,
+  "lo": 8,
+  "rainLine": "Rain from 21:00 today",
+  "chart": "<svg viewBox=\"0 0 1000 205\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DM Sans, sans-serif\"><rect x=\"200.0\" y=\"102\" width=\"240.0\" height=\"66\" fill=\"#ececec\"/><g transform=\"translate(81.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><path transform=\"translate(0 2) scale(1)\" d=\"M18 46h30a10 10 0 0 0 1-20 14 14 0 0 0-27-3 10 10 0 0 0-4 23z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"100.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">10°</text><text x=\"100.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >18</text><line x1=\"100.0\" y1=\"168\" x2=\"100.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"166.4\" y=\"150.6\" width=\"27.2\" height=\"17.4\" fill=\"#b5b5b5\"/><rect x=\"206.4\" y=\"126.0\" width=\"27.2\" height=\"42.0\" fill=\"#555\"/><g transform=\"translate(201.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><path transform=\"translate(0 -6) scale(1)\" d=\"M18 46h30a10 10 0 0 0 1-20 14 14 0 0 0-27-3 10 10 0 0 0-4 23z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"47\" x2=\"24\" y2=\"56\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"38\" y1=\"47\" x2=\"36\" y2=\"56\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"220.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">10°</text><text x=\"220.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >21</text><line x1=\"220.0\" y1=\"168\" x2=\"220.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"246.4\" y=\"109.2\" width=\"27.2\" height=\"58.8\" fill=\"#000\"/><rect x=\"286.4\" y=\"108.0\" width=\"27.2\" height=\"60.0\" fill=\"#555\"/><rect x=\"326.4\" y=\"109.8\" width=\"27.2\" height=\"58.2\" fill=\"#555\"/><g transform=\"translate(321.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><path transform=\"translate(0 -6) scale(1)\" d=\"M18 46h30a10 10 0 0 0 1-20 14 14 0 0 0-27-3 10 10 0 0 0-4 23z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"47\" x2=\"24\" y2=\"56\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"38\" y1=\"47\" x2=\"36\" y2=\"56\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">8°</text><text x=\"340.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" font-weight=\"700\">Sun</text><line x1=\"340.0\" y1=\"168\" x2=\"340.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"320.0\" y1=\"90\" x2=\"320.0\" y2=\"168\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><rect x=\"366.4\" y=\"116.4\" width=\"27.2\" height=\"51.6\" fill=\"#555\"/><rect x=\"406.4\" y=\"126.6\" width=\"27.2\" height=\"41.4\" fill=\"#b5b5b5\"/><rect x=\"446.4\" y=\"139.2\" width=\"27.2\" height=\"28.8\" fill=\"#b5b5b5\"/><g transform=\"translate(441.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><path transform=\"translate(0 2) scale(1)\" d=\"M18 46h30a10 10 0 0 0 1-20 14 14 0 0 0-27-3 10 10 0 0 0-4 23z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"460.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">8°</text><text x=\"460.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >03</text><line x1=\"460.0\" y1=\"168\" x2=\"460.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"486.4\" y=\"148.2\" width=\"27.2\" height=\"19.8\" fill=\"#b5b5b5\"/><rect x=\"526.4\" y=\"148.8\" width=\"27.2\" height=\"19.2\" fill=\"#b5b5b5\"/><rect x=\"566.4\" y=\"145.2\" width=\"27.2\" height=\"22.8\" fill=\"#b5b5b5\"/><g transform=\"translate(561.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><path transform=\"translate(-4 2) scale(1.05)\" d=\"M40 12a20 20 0 1 0 14 30 16 16 0 0 1-14-30z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"580.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">8°</text><text x=\"580.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >06</text><line x1=\"580.0\" y1=\"168\" x2=\"580.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"606.4\" y=\"144.6\" width=\"27.2\" height=\"23.4\" fill=\"#b5b5b5\"/><rect x=\"646.4\" y=\"151.2\" width=\"27.2\" height=\"16.8\" fill=\"#b5b5b5\"/><rect x=\"686.4\" y=\"160.8\" width=\"27.2\" height=\"7.2\" fill=\"#b5b5b5\"/><g transform=\"translate(681.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"24\" cy=\"22\" r=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"37.0\" y1=\"22.0\" x2=\"43.0\" y2=\"22.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"33.2\" y1=\"31.2\" x2=\"37.4\" y2=\"35.4\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"35.0\" x2=\"24.0\" y2=\"41.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14.8\" y1=\"31.2\" x2=\"10.6\" y2=\"35.4\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"11.0\" y1=\"22.0\" x2=\"5.0\" y2=\"22.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14.8\" y1=\"12.8\" x2=\"10.6\" y2=\"8.6\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"9.0\" x2=\"24.0\" y2=\"3.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"33.2\" y1=\"12.8\" x2=\"37.4\" y2=\"8.6\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path transform=\"translate(6 6) scale(0.95)\" d=\"M18 46h30a10 10 0 0 0 1-20 14 14 0 0 0-27-3 10 10 0 0 0-4 23z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"700.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">8°</text><text x=\"700.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >09</text><line x1=\"700.0\" y1=\"168\" x2=\"700.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><g transform=\"translate(801.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"47.0\" y1=\"32.0\" x2=\"53.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"42.6\" y1=\"42.6\" x2=\"46.8\" y2=\"46.8\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"32.0\" y1=\"47.0\" x2=\"32.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"21.4\" y1=\"42.6\" x2=\"17.2\" y2=\"46.8\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"17.0\" y1=\"32.0\" x2=\"11.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"21.4\" y1=\"21.4\" x2=\"17.2\" y2=\"17.2\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"32.0\" y1=\"17.0\" x2=\"32.0\" y2=\"11.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"42.6\" y1=\"21.4\" x2=\"46.8\" y2=\"17.2\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"820.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">9°</text><text x=\"820.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >12</text><line x1=\"820.0\" y1=\"168\" x2=\"820.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><g transform=\"translate(921.0 0)\"><svg x=\"0\" y=\"0\" viewBox=\"0 0 64 64\" width=\"38\" height=\"38\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"47.0\" y1=\"32.0\" x2=\"53.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"42.6\" y1=\"42.6\" x2=\"46.8\" y2=\"46.8\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"32.0\" y1=\"47.0\" x2=\"32.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"21.4\" y1=\"42.6\" x2=\"17.2\" y2=\"46.8\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"17.0\" y1=\"32.0\" x2=\"11.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"21.4\" y1=\"21.4\" x2=\"17.2\" y2=\"17.2\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"32.0\" y1=\"17.0\" x2=\"32.0\" y2=\"11.0\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"42.6\" y1=\"21.4\" x2=\"46.8\" y2=\"17.2\" stroke=\"#000\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></g><text x=\"940.0\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\">9°</text><text x=\"940.0\" y=\"198\" text-anchor=\"middle\" font-size=\"25\" fill=\"#333\" >15</text><line x1=\"940.0\" y1=\"168\" x2=\"940.0\" y2=\"174\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"0\" y1=\"168\" x2=\"1000\" y2=\"168\" stroke=\"#000\" stroke-width=\"2.5\"/></svg>",
+  "when": [
+    {
+      "label": "Today",
+      "items": [
+        {
+          "b": "Dry",
+          "t": "16:00–21:00"
+        },
+        {
+          "b": "Rain",
+          "t": "21:00–00:00, heaviest ~22:00"
+        },
+        {
+          "b": "Gusts",
+          "t": "up to 69 km/h 16–00"
+        },
+        {
+          "b": "Coldest",
+          "t": "23:00 (9°, feels 3°)"
+        }
+      ]
+    },
+    {
+      "label": "Overnight",
+      "items": [
+        {
+          "b": "Rain",
+          "t": "00:00–03:00"
+        },
+        {
+          "b": "Dry",
+          "t": "from 03:00"
+        },
+        {
+          "b": "Gusts",
+          "t": "up to 61 km/h 00–07"
+        },
+        {
+          "b": "Low",
+          "t": "8° at 08:00, feels 3°"
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "name": "Sun",
+      "kind": "drizzle",
+      "hi": 11,
+      "lo": 7,
+      "pop": 97,
+      "when": "Rain 21–00"
+    },
+    {
+      "name": "Mon",
+      "kind": "cloud",
+      "hi": 11,
+      "lo": 8,
+      "pop": 53,
+      "when": "Dry"
+    },
+    {
+      "name": "Tue",
+      "kind": "drizzle",
+      "hi": 10,
+      "lo": 7,
+      "pop": 50,
+      "when": "Drizzle 21–00"
+    },
+    {
+      "name": "Wed",
+      "kind": "rain",
+      "hi": 10,
+      "lo": 5,
+      "pop": 90,
+      "when": "Rain all day"
+    }
+  ],
+  "outfit": {
+    "pants": "trousers",
+    "shoes": "rainboots",
+    "top": "sweater",
+    "outer": "raincoat",
+    "scarf": true,
+    "beanie": false,
+    "gloves": false,
+    "cap": false,
+    "shades": false,
+    "umbrella": false,
+    "hood": true,
+    "windy": true,
+    "mood": "meh",
+    "scene": "rain",
+    "items": [
+      "Raincoat",
+      "Knit sweater",
+      "Warm trousers",
+      "Scarf",
+      "Rain boots"
+    ],
+    "line": "Rain 21–22. Hood up, too gusty!"
+  },
+  "chartTitle": "Next 24 hours",
+  "dressedFor": "Dressed for today",
+  "fitLabel": "Today's fit",
+  "fitRange": "07–21 · feels 5° · 10–11°",
+  "sunrise": "08:50",
+  "sunset": "16:31",
+  "daylight": "7h 41m",
+  "uv": 1
+}
